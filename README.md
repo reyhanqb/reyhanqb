@@ -2,15 +2,13 @@
 
 ###
 
-<p align="left">My name is Reyhan, a recent graduate in Information Technology.</p>
+<p align="left">My name is Reyhan, a recent graduate in Information Technology. I like to make things that are interesting to me. Interested in data analytics and machine learning. Currently exploring automations mostly with Python 😇.</p>
+
+![simpson](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExeDlpazY1d3Aza3B0eHB3b21jMXp5Z3cxOTkxaWF6b3hsOGw2OWtlMyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/D9ujqMZoTtjAQ/giphy.gif)
 
 ###
 
-<p align="left">I like to make things that are interesting to me.</p>
-
-###
-
-<h2 align="left">Some languages/library I have work with</h2>
+<h2 align="left">Some language/libraries I have work with</h2>
 
 ###
 
